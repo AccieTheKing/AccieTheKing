@@ -1,6 +1,6 @@
 
 ## Programming languages I know
-- PHP / Laravel
+- PHP
 - JavaScript, TypeScript
 - Java (Most of the important concepts) | Basics of Spring Boot
 
